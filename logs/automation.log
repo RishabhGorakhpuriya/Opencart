@@ -1,0 +1,226 @@
+15:19:48.777 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\risha\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+15:21:32.671 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Starting TC0001_AccountRegistrationTest **************
+15:21:33.103 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Click on MyAccount Link **************
+15:21:34.329 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Click on Registration Link **************
+15:21:34.353 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Providing personal details **************
+15:21:37.592 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Validate expected message **************
+15:21:37.660 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Click on MyAccount Link **************
+16:20:27.858 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  E:\Automation Tutorial\AutomationProject-1\testing.xml
+
+16:20:44.692 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Starting TC0001_AccountRegistrationTest **************
+16:20:45.207 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Click on MyAccount Link **************
+16:20:46.497 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Click on Registration Link **************
+16:20:46.527 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Providing personal details **************
+16:20:49.819 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Validate expected message **************
+16:20:49.887 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Finished TC0001_AccountRegistrationTest *******
+16:21:24.049 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  E:\Automation Tutorial\AutomationProject-1\testing.xml
+
+16:21:28.191 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Starting TC0001_AccountRegistrationTest **************
+16:21:28.520 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Click on MyAccount Link **************
+16:21:29.302 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Click on Registration Link **************
+16:21:29.312 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Providing personal details **************
+16:21:32.544 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Validate expected message **************
+16:21:32.611 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Finished TC0001_AccountRegistrationTest *******
+16:27:17.836 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  E:\Automation Tutorial\AutomationProject-1\crossbrowserteting.xml
+
+16:27:22.979 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Starting TC0001_AccountRegistrationTest **************
+16:27:23.702 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Click on MyAccount Link **************
+16:27:25.383 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Click on Registration Link **************
+16:27:25.493 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Providing personal details **************
+16:27:28.596 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Validate expected message **************
+16:27:28.668 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Finished TC0001_AccountRegistrationTest *******
+16:28:46.964 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Starting TC0001_AccountRegistrationTest **************
+16:28:47.190 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Click on MyAccount Link **************
+16:28:48.017 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Click on Registration Link **************
+16:28:48.026 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Providing personal details **************
+16:28:51.230 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Validate expected message **************
+16:28:51.296 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Finished TC0001_AccountRegistrationTest *******
+16:29:48.986 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  E:\Automation Tutorial\AutomationProject-1\crossbrowserteting.xml
+
+16:29:56.606 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - ************ Starting TC0001_AccountRegistrationTest **************
+16:29:56.731 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - ************ Starting TC0001_AccountRegistrationTest **************
+16:29:57.779 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - ************ Click on MyAccount Link **************
+16:29:57.903 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - ************ Click on MyAccount Link **************
+16:29:58.978 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - ************ Click on Registration Link **************
+16:29:58.988 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - ************ Providing personal details **************
+16:29:59.536 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - ************ Click on Registration Link **************
+16:29:59.550 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - ************ Providing personal details **************
+16:30:02.097 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - ************ Validate expected message **************
+16:30:02.185 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - ****** Finished TC0001_AccountRegistrationTest *******
+16:30:03.559 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - ************ Validate expected message **************
+16:30:03.614 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - ****** Finished TC0001_AccountRegistrationTest *******
+00:02:07.196 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  E:\Automation Tutorial\AutomationProject-1\testing.xml
+
+00:02:15.175 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC002_LoginTest *****
+00:02:19.405 [main] INFO  testCases.TC002_LoginTest - ***** finished  TC002_LoginTest *****
+00:19:07.333 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  E:\Automation Tutorial\AutomationProject-1\testing.xml
+
+00:20:17.106 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  E:\Automation Tutorial\AutomationProject-1\testing.xml
+
+00:21:34.959 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  E:\Automation Tutorial\AutomationProject-1\testing.xml
+
+00:23:02.326 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\risha\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+00:23:18.424 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  E:\Automation Tutorial\AutomationProject-1\testing.xml
+
+00:23:28.653 [main] INFO  testCases.TC003_LoginDDT - ******* Starting TC003_LoginDDT *******
+00:23:41.644 [main] INFO  testCases.TC003_LoginDDT - ******* Finished TC003_LoginDDT *********
+00:23:41.652 [main] INFO  testCases.TC003_LoginDDT - ******* Starting TC003_LoginDDT *******
+00:23:54.733 [main] INFO  testCases.TC003_LoginDDT - ******* Finished TC003_LoginDDT *********
+00:23:54.743 [main] INFO  testCases.TC003_LoginDDT - ******* Starting TC003_LoginDDT *******
+00:24:07.234 [main] INFO  testCases.TC003_LoginDDT - ******* Finished TC003_LoginDDT *********
+00:24:07.246 [main] INFO  testCases.TC003_LoginDDT - ******* Starting TC003_LoginDDT *******
+00:24:19.561 [main] INFO  testCases.TC003_LoginDDT - ******* Finished TC003_LoginDDT *********
+00:24:19.565 [main] INFO  testCases.TC003_LoginDDT - ******* Starting TC003_LoginDDT *******
+00:24:23.038 [main] INFO  testCases.TC003_LoginDDT - ******* Finished TC003_LoginDDT *********
+16:03:09.396 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  E:\Automation Tutorial\AutomationProject-1\testing.xml
+
+16:03:27.796 [main] INFO  testCases.TC003_LoginDDT - ******* Starting TC003_LoginDDT *******
+16:03:46.332 [main] INFO  testCases.TC003_LoginDDT - ******* Finished TC003_LoginDDT *********
+16:03:46.344 [main] INFO  testCases.TC003_LoginDDT - ******* Starting TC003_LoginDDT *******
+16:03:58.717 [main] INFO  testCases.TC003_LoginDDT - ******* Finished TC003_LoginDDT *********
+16:03:58.725 [main] INFO  testCases.TC003_LoginDDT - ******* Starting TC003_LoginDDT *******
+16:04:11.661 [main] INFO  testCases.TC003_LoginDDT - ******* Finished TC003_LoginDDT *********
+16:04:11.677 [main] INFO  testCases.TC003_LoginDDT - ******* Starting TC003_LoginDDT *******
+16:04:23.843 [main] INFO  testCases.TC003_LoginDDT - ******* Finished TC003_LoginDDT *********
+16:04:23.859 [main] INFO  testCases.TC003_LoginDDT - ******* Starting TC003_LoginDDT *******
+16:04:27.043 [main] INFO  testCases.TC003_LoginDDT - ******* Finished TC003_LoginDDT *********
+16:18:12.382 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  E:\Automation Tutorial\AutomationProject-1\grouping.xml
+
+16:18:17.853 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Starting TC0001_AccountRegistrationTest **************
+16:18:18.563 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Click on MyAccount Link **************
+16:18:19.847 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Click on Registration Link **************
+16:18:19.869 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Providing personal details **************
+16:18:23.307 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Validate expected message **************
+16:18:23.366 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Finished TC0001_AccountRegistrationTest *******
+16:18:27.984 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC002_LoginTest *****
+16:18:30.747 [main] INFO  testCases.TC002_LoginTest - ***** finished  TC002_LoginTest *****
+16:21:23.031 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  E:\Automation Tutorial\AutomationProject-1\grouping.xml
+
+16:21:27.265 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Starting TC0001_AccountRegistrationTest **************
+16:21:27.682 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Click on MyAccount Link **************
+16:21:28.796 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Click on Registration Link **************
+16:21:28.804 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Providing personal details **************
+16:21:32.194 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Validate expected message **************
+16:21:32.262 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Finished TC0001_AccountRegistrationTest *******
+16:21:36.024 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC002_LoginTest *****
+16:21:38.565 [main] INFO  testCases.TC002_LoginTest - ***** finished  TC002_LoginTest *****
+17:39:04.633 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  E:\Automation Tutorial\AutomationProject-1\grouping.xml
+
+17:39:10.655 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Starting TC0001_AccountRegistrationTest **************
+17:39:10.974 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Click on MyAccount Link **************
+17:39:11.900 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Click on Registration Link **************
+17:39:11.911 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Providing personal details **************
+17:39:15.471 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Validate expected message **************
+17:39:15.534 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Finished TC0001_AccountRegistrationTest *******
+17:39:18.747 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC002_LoginTest *****
+17:39:21.232 [main] INFO  testCases.TC002_LoginTest - ***** finished  TC002_LoginTest *****
+17:41:13.812 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  E:\Automation Tutorial\AutomationProject-1\grouping.xml
+
+17:41:18.462 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Starting TC0001_AccountRegistrationTest **************
+17:41:18.811 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Click on MyAccount Link **************
+17:41:19.770 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Click on Registration Link **************
+17:41:19.776 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Providing personal details **************
+17:41:23.161 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Validate expected message **************
+17:41:23.219 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Finished TC0001_AccountRegistrationTest *******
+17:41:27.141 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC002_LoginTest *****
+17:43:46.524 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  E:\Automation Tutorial\AutomationProject-1\grouping.xml
+
+17:43:50.887 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Starting TC0001_AccountRegistrationTest **************
+17:43:51.442 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Click on MyAccount Link **************
+17:43:52.977 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Click on Registration Link **************
+17:43:52.977 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Providing personal details **************
+17:43:56.878 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Validate expected message **************
+17:43:56.976 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Finished TC0001_AccountRegistrationTest *******
+17:44:00.239 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC002_LoginTest *****
+23:20:23.955 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  E:\Automation Tutorial\AutomationProject-1\grouping.xml
+
+23:20:31.466 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Starting TC0001_AccountRegistrationTest **************
+23:20:31.757 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Click on MyAccount Link **************
+23:20:32.980 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Click on Registration Link **************
+23:20:33.040 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Providing personal details **************
+23:20:36.680 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Validate expected message **************
+23:20:36.721 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Finished TC0001_AccountRegistrationTest *******
+23:20:40.929 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC002_LoginTest *****
+23:20:43.335 [main] INFO  testCases.TC002_LoginTest - ***** finished  TC002_LoginTest *****
+23:22:42.835 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  E:\Automation Tutorial\AutomationProject-1\grouping.xml
+
+23:22:43.192 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Starting TC0001_AccountRegistrationTest **************
+23:22:43.265 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC002_LoginTest *****
+23:23:45.770 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  E:\Automation Tutorial\AutomationProject-1\grouping.xml
+
+23:23:56.631 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Starting TC0001_AccountRegistrationTest **************
+23:23:56.930 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Click on MyAccount Link **************
+23:23:57.791 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Click on Registration Link **************
+23:23:57.807 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Providing personal details **************
+23:24:00.716 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Validate expected message **************
+23:24:00.831 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Finished TC0001_AccountRegistrationTest *******
+23:24:05.853 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC002_LoginTest *****
+23:24:08.154 [main] INFO  testCases.TC002_LoginTest - ***** finished  TC002_LoginTest *****
+12:18:29.763 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  E:\Automation Tutorial\AutomationProject-1\grid-docker.xml
+
+12:18:49.471 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Starting TC0001_AccountRegistrationTest **************
+12:18:50.022 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Click on MyAccount Link **************
+12:18:51.233 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Click on Registration Link **************
+12:18:51.265 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Providing personal details **************
+12:18:55.632 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Validate expected message **************
+12:18:55.782 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Finished TC0001_AccountRegistrationTest *******
+12:18:59.901 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC002_LoginTest *****
+12:19:04.988 [main] INFO  testCases.TC002_LoginTest - ***** finished  TC002_LoginTest *****
+12:20:58.992 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  E:\Automation Tutorial\AutomationProject-1\grid-docker.xml
+
+12:21:19.296 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Starting TC0001_AccountRegistrationTest **************
+12:21:19.760 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Click on MyAccount Link **************
+12:21:23.219 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Click on Registration Link **************
+12:21:23.226 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Providing personal details **************
+12:21:27.384 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Validate expected message **************
+12:21:27.509 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Finished TC0001_AccountRegistrationTest *******
+12:21:35.036 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC002_LoginTest *****
+12:21:38.501 [main] INFO  testCases.TC002_LoginTest - ***** finished  TC002_LoginTest *****
+18:56:10.341 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Starting TC0001_AccountRegistrationTest **************
+18:56:14.533 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Click on MyAccount Link **************
+18:56:16.368 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Click on Registration Link **************
+18:56:16.383 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Providing personal details **************
+18:56:23.752 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Validate expected message **************
+18:56:24.017 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Finished TC0001_AccountRegistrationTest *******
+18:56:32.086 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC002_LoginTest *****
+18:56:35.231 [main] INFO  testCases.TC002_LoginTest - ***** finished  TC002_LoginTest *****
+18:59:29.534 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Starting TC0001_AccountRegistrationTest **************
+18:59:30.280 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Click on MyAccount Link **************
+18:59:31.966 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Click on Registration Link **************
+18:59:31.995 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Providing personal details **************
+18:59:37.896 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Validate expected message **************
+18:59:38.260 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Finished TC0001_AccountRegistrationTest *******
+18:59:44.083 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC002_LoginTest *****
+18:59:49.589 [main] INFO  testCases.TC002_LoginTest - ***** finished  TC002_LoginTest *****
+19:27:28.718 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Starting TC0001_AccountRegistrationTest **************
+19:27:29.169 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Click on MyAccount Link **************
+19:27:30.224 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Click on Registration Link **************
+19:27:30.229 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Providing personal details **************
+19:27:33.258 [main] INFO  testCases.TC001_AccountRegistrationTest - ************ Validate expected message **************
+19:27:33.375 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Finished TC0001_AccountRegistrationTest *******
+19:27:36.571 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC002_LoginTest *****
+19:27:39.182 [main] INFO  testCases.TC002_LoginTest - ***** finished  TC002_LoginTest *****

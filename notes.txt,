@@ -1,0 +1,5 @@
+Logging - record all event in the form of test.
+Log Level - All < Trace < Debug < Info < Warn < Error < Fatal < Off
+
+Appenders - Where to generate logs (console/flie)
+Loggers - Whats type of logs generate (All < Trace < Debug < Info < Warn < Error < Fatal < Off)
